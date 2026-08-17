@@ -1,0 +1,24 @@
+{
+  "fd34db72-6d42-45c8-86ca-d326a9c54ace": {
+    "name": "Greeter",
+    "task_type": "function",
+    "func_name": "say_hello",
+    "command": null,
+    "args": [],
+    "kwargs": {
+      "name": "Rahul"
+    },
+    "schedule_type": "interval",
+    "schedule_value": "10",
+    "max_retries": 0,
+    "retry_delay": 5.0,
+    "id": "fd34db72-6d42-45c8-86ca-d326a9c54ace",
+    "status": "success",
+    "enabled": true,
+    "created_at": "2026-08-17T14:27:00.571515",
+    "last_run": "2026-08-17T14:32:24.497204",
+    "next_run": "2026-08-17T14:32:34.497489",
+    "run_count": 5,
+    "last_error": null
+  }
+}

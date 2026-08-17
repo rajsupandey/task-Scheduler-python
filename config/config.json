@@ -1,0 +1,15 @@
+{
+  "storage": {
+    "backend": "json",
+    "json_path": "config/tasks.json",
+    "sqlite_path": "config/tasks.db"
+  },
+  "scheduler": {
+    "poll_interval": 1.0,
+    "max_workers": 4
+  },
+  "logging": {
+    "log_file": "logs/scheduler.log",
+    "level": "INFO"
+  }
+}

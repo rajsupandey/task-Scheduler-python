@@ -1,0 +1,15 @@
+
+2026-08-12 13:31:36 | INFO     | scheduler | Scheduler loop started (poll_interval=1.0s).
+2026-08-17 14:27:00 | INFO     | scheduler | Added task 'Greeter' (fd34db72)
+2026-08-17 14:31:44 | INFO     | scheduler | Scheduler loop started (poll_interval=1.0s).
+2026-08-17 14:31:44 | INFO     | scheduler | Running task 'Greeter' (fd34db72)
+2026-08-17 14:31:44 | INFO     | scheduler | Task 'Greeter' (fd34db72) completed successfully.
+2026-08-17 14:31:54 | INFO     | scheduler | Running task 'Greeter' (fd34db72)
+2026-08-17 14:31:54 | INFO     | scheduler | Task 'Greeter' (fd34db72) completed successfully.
+2026-08-17 14:32:04 | INFO     | scheduler | Running task 'Greeter' (fd34db72)
+2026-08-17 14:32:04 | INFO     | scheduler | Task 'Greeter' (fd34db72) completed successfully.
+2026-08-17 14:32:14 | INFO     | scheduler | Running task 'Greeter' (fd34db72)
+2026-08-17 14:32:14 | INFO     | scheduler | Task 'Greeter' (fd34db72) completed successfully.
+2026-08-17 14:32:24 | INFO     | scheduler | Running task 'Greeter' (fd34db72)
+2026-08-17 14:32:24 | INFO     | scheduler | Task 'Greeter' (fd34db72) completed successfully.
+2026-08-17 14:32:25 | INFO     | scheduler | Scheduler shut down.
